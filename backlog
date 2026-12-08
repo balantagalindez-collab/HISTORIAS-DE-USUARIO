@@ -1,0 +1,36 @@
+Backlog del Producto - Parcial C
+Sistema de Registro y Control de Calificaciones - Universidad Uniajc
+Descripción general
+Sistema en consola que automatiza el registro de estudiantes y sus tres notas (cortes), el cálculo del promedio final, la determinación de aprobado o reprobado y la generación de reportes en archivo TXT.
+Reglas de negocio
+•	Cada estudiante tiene tres notas, una por corte evaluativo.
+•	La nota mínima es 0.0 y la máxima es 5.0.
+•	Promedio final = (Corte 1 + Corte 2 + Corte 3) / 3.
+•	Aprobado: promedio mayor o igual a 3.0. Reprobado: promedio menor a 3.0.
+•	El código del estudiante es único.
+Historias de usuario
+ID	Historia de usuario	Criterios de aceptación	Prioridad	Estado
+HU1	Como docente, quiero un menú de operaciones continuo para usar el sistema sin reiniciarlo.	El menú se repite hasta elegir Salir. Las opciones inválidas muestran un aviso.	Alta	Hecho
+HU2	Como docente, quiero registrar estudiantes con código, nombre, apellido y semestre.	No se permiten campos vacíos ni códigos repetidos.	Alta	Hecho
+HU3	Como docente, quiero registrar las notas de Corte 1, 2 y 3 de cada estudiante.	Se piden las tres notas y se guardan asociadas al estudiante.	Alta	Hecho
+HU4	Como docente, quiero que el sistema valide las notas.	Solo se aceptan valores numéricos entre 0.0 y 5.0; si no, se vuelve a pedir.	Alta	Hecho
+HU5	Como docente, quiero ver el listado de estudiantes registrados.	Se muestran código, nombre, semestre, notas, promedio y estado.	Media	Hecho
+HU6	Como docente, quiero consultar las notas de un estudiante por su código.	Si el código existe se muestran sus datos; si no, un mensaje de no encontrado.	Media	Hecho
+HU7	Como docente, quiero que se calcule el promedio final de cada estudiante.	Promedio = suma de los tres cortes dividida entre 3.	Alta	Hecho
+HU8	Como docente, quiero saber si un estudiante está aprobado o reprobado.	Aprobado con promedio >= 3.0; reprobado con promedio < 3.0.	Alta	Hecho
+HU9	Como docente, quiero ver la cantidad de estudiantes registrados, aprobados y reprobados.	Los tres conteos se muestran correctamente en pantalla.	Media	Hecho
+HU10	Como docente, quiero ver el estudiante con el mejor promedio y el de promedio más bajo.	Se muestra el nombre y el promedio de cada uno.	Media	Hecho
+HU11	Como docente, quiero generar un reporte en archivo TXT.	Se crea reporte.txt con la lista de estudiantes y los reportes.	Alta	Hecho
+HU12	Como estudiante del parcial, quiero documentar el proyecto en GitHub y grabar un video explicativo.	El repositorio incluye requerimientos, backlog, código y enlace al video.	Alta	Pendiente
+Plan de trabajo sugerido
+Sprint	Historias	Objetivo
+1	HU1, HU2	Menú principal y registro de estudiantes.
+2	HU3, HU4	Registro de notas con validación.
+3	HU5, HU6, HU7, HU8	Consultas, promedio y estado.
+4	HU9, HU10, HU11	Reportes en pantalla y exportación a TXT.
+5	HU12	Documentación en GitHub y video explicativo.
+Definición de terminado
+•	El código funciona sin errores con datos válidos e inválidos.
+•	Todas las notas ingresadas están dentro del rango 0.0 a 5.0.
+•	El reporte TXT se genera correctamente.
+•	El repositorio de GitHub contiene requerimientos, backlog y código.
